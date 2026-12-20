@@ -42,8 +42,10 @@ print("Sorted by keys:", key_sort)
 print("Sorted by values:", value_sort)
 ```
 
-## Sample Output
+## Sample Output:
+
 <img width="1181" height="92" alt="image" src="https://github.com/user-attachments/assets/cf2e1113-4553-4dae-b9fa-804fb4ec3733" />
 
-## Result
+## Result:
+
 Thus, the Python program to sort dictionary keys and values in alphabetical order was executed successfully.
