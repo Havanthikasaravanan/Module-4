@@ -22,8 +22,10 @@ obj.mech(r)
 
 ```
 
-## Output
+## Output:
+
 <img width="697" height="67" alt="image" src="https://github.com/user-attachments/assets/e1434ea5-bd1c-4d46-8968-646db587ca23" />
 
-## Result
+## Result:
+
 Thus, the Python program to calculate the area of a circle using a class and method was executed successfully.
