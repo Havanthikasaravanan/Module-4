@@ -21,8 +21,10 @@ except IndexError:
     
 ```
 
-## Output
+## Output:
+
 <img width="1042" height="47" alt="image" src="https://github.com/user-attachments/assets/40b53b31-3eb7-4efa-9fe7-ed297ce83e55" />
 
-## Result
+## Result:
+
 Thus, the Python program to handle IndexError using the try-except block was executed successfully.
