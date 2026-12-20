@@ -21,8 +21,10 @@ def merge():
 merge()
 
 ```
-## Output
+## Output:
+
 <img width="747" height="47" alt="image" src="https://github.com/user-attachments/assets/02565a84-02f7-486f-87f5-19f3646bee83" />
 
-## Result
+## Result:
+
 Thus, the Python program to merge two dictionaries was executed successfully.
